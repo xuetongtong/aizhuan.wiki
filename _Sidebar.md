@@ -7,6 +7,11 @@
     * [审核]()
     * [上架]()
     * [下架]()
+*  类目接口
+    * [查询]()
+    * [查询，根据父类目]()
+    * [新增]()
+    * [编辑]()
 ## 商家版后台
 
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
